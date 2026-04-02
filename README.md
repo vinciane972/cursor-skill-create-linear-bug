@@ -13,7 +13,7 @@ Skill Cursor qui guide l’agent pour créer une issue **Linear** de type bug à
 ## Installation
 
 ```bash
-git clone https://github.com/<vous>/cursor-skill-create-linear-bug.git
+git clone https://github.com/vinciane972/cursor-skill-create-linear-bug.git
 cp -r cursor-skill-create-linear-bug/create-linear-bug ~/.cursor/skills/
 ```
 
